@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+backend/.venv/
+backend/venv/
+
+# Local environment files
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Runtime storage and temp outputs
+storage/
+backend/storage/
+tmp_smoke/
+*.log
+
+# Frontend and build artifacts
+**/node_modules/
+**/dist/
+**/build/
+coverage/
+
+# Large local archives
+*.zip
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
